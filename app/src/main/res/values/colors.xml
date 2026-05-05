@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pokeball_red">#E53935</color>
+    <color name="pokeball_white">#FFFFFF</color>
+    <color name="pokeball_black">#212121</color>
+    <color name="pokeball_gray">#B0BEC5</color>
+    <color name="pokeball_background">#ECEFF1</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Pokédex profile theme -->
+    <color name="dex_bg">#1A0000</color>
+    <color name="dex_surface">#2D0A0A</color>
+    <color name="dex_card">#0D0D0D</color>
+    <color name="dex_yellow">#FFE033</color>
+    <color name="dex_green">#00E676</color>
+    <color name="dex_blue">#448AFF</color>
+    <color name="dex_red">#CC0000</color>
+    <color name="dex_text_secondary">#AAAAAA</color>
+    <color name="dex_text_primary">#FFFFFF</color>
+    <color name="dex_on_surface">#FFFFFF</color>
+    <color name="dex_accent">#FFE033</color>
+    <color name="dex_accent_variant">#CC0000</color>
+    <color name="pokeball_red_light">#FFCDD2</color>
+    <color name="pokeball_disabled">#BDBDBD</color>
+
+    <!-- ── Tema Zafiro (paleta proporcionada) ───────────────────────────
+         Para añadir un tercer tema: duplica este bloque con nombres nuevos
+         y crea un nuevo Theme.Buscapelea.X en themes.xml.
+         ────────────────────────────────────────────────────────────────── -->
+    <color name="black">#000000</color>
+    <color name="zafiro_bg">#050A14</color>
+    <color name="zafiro_surface">#0D1B2E</color>
+    <color name="zafiro_card">#091526</color>
+    <color name="zafiro_primary">#2953A5</color>
+    <color name="zafiro_primary_light">#A8C0E8</color>
+    <color name="zafiro_glaucous">#587ABA</color>
+    <color name="zafiro_ruby">#9C1D24</color>
+    <color name="zafiro_alabaster">#E2E2E2</color>
+    <color name="zafiro_text_secondary">#8A9BB8</color>
+</resources>

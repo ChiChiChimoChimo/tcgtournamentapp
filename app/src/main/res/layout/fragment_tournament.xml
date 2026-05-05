@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorDexBg"
+    android:fillViewport="true">
+
+    <!-- ConstraintLayout Bento Grid para la pantalla de torneo -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- ══════════════════════════════════════════════════════════════════
+             FILA 1 — Nombre del torneo + badge de estado (full width)
+             ════════════════════════════════════════════════════════════════ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardTorneoInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="?attr/colorDexSurface"
+            app:cardCornerRadius="@dimen/card_corner"
+            app:cardElevation="4dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Header label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pressstart2p_regular"
+                    android:letterSpacing="0.1"
+                    android:text="TORNEO"
+                    android:textColor="?attr/colorDexRed"
+                    android:textSize="8sp" />
+
+                <!-- Nombre del torneo -->
+                <TextView
+                    android:id="@+id/tvTorneoNombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:text="Sin torneo activo"
+                    android:textColor="?attr/colorDexTextPrimary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- Estado badge -->
+                <TextView
+                    android:id="@+id/tvTorneoEstado"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/badge_estado"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:paddingStart="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="4dp"
+                    android:text="—"
+                    android:textColor="?attr/colorDexTextPrimary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ══════════════════════════════════════════════════════════════════
+             FILA 2 — 40% Info ronda | 58% Mi rival esta ronda
+             ════════════════════════════════════════════════════════════════ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRondaInfo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="4dp"
+            app:cardBackgroundColor="?attr/colorDexSurface"
+            app:cardCornerRadius="@dimen/card_corner"
+            app:cardElevation="4dp"
+            app:layout_constraintBottom_toBottomOf="@id/cardRival"
+            app:layout_constraintEnd_toStartOf="@id/cardRival"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardTorneoInfo"
+            app:layout_constraintWidth_percent="0.38">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pressstart2p_regular"
+                    android:gravity="center"
+                    android:text="RONDA"
+                    android:textColor="?attr/colorDexTextSecondary"
+                    android:textSize="6sp" />
+
+                <TextView
+                    android:id="@+id/tvTorneoRonda"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:gravity="center"
+                    android:text="—"
+                    android:textColor="?attr/colorDexTextPrimary"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTorneoFormato"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:gravity="center"
+                    android:text=""
+                    android:textColor="?attr/colorDexTextSecondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card rival (con borde amarillo, ocupa el 58% derecho) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRival"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="4dp"
+            app:cardBackgroundColor="?attr/colorDexSurface"
+            app:cardCornerRadius="@dimen/card_corner"
+            app:cardElevation="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/cardRondaInfo"
+            app:layout_constraintTop_toBottomOf="@id/cardTorneoInfo"
+            app:layout_constraintWidth_percent="0.595"
+            app:strokeColor="?attr/colorDexAccent"
+            app:strokeWidth="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pressstart2p_regular"
+                    android:letterSpacing="0.05"
+                    android:text="TU RIVAL"
+                    android:textColor="?attr/colorDexAccent"
+                    android:textSize="7sp" />
+
+                <TextView
+                    android:id="@+id/tvRivalNombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:text="—"
+                    android:textColor="?attr/colorDexTextPrimary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvRivalRecord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/exo2_variablefont_wght"
+                    android:text=""
+                    android:textColor="?attr/colorDexTextSecondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ══════════════════════════════════════════════════════════════════
+             FILA 3 — Standings (full width)
+             ════════════════════════════════════════════════════════════════ -->
+        <TextView
+            android:id="@+id/tvStandingsLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:letterSpacing="0.1"
+            android:text="STANDINGS"
+            android:textColor="?attr/colorDexTextSecondary"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardRival" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvStandings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvStandingsLabel" />
+
+        <!-- ══════════════════════════════════════════════════════════════════
+             HISTORIAL (visible solo cuando no hay torneo activo)
+             ════════════════════════════════════════════════════════════════ -->
+        <LinearLayout
+            android:id="@+id/layoutHistory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rvStandings">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pressstart2p_regular"
+                android:letterSpacing="0.1"
+                android:text="HISTORIAL"
+                android:textColor="?attr/colorDexTextSecondary"
+                android:textSize="8sp" />
+
+            <TextView
+                android:id="@+id/tvHistoryEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/exo2_variablefont_wght"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="No has participado en ningún torneo todavía."
+                android:textColor="?attr/colorDexTextSecondary"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

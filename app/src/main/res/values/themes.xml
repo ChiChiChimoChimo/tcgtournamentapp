@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CircleAvatarStyle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ══════════════════════════════════════════════════════════════════
+         TEMA 1 — Pokédex Rojo (por defecto)
+         ══════════════════════════════════════════════════════════════════ -->
+    <style name="Theme.Buscapelea" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/pokeball_red</item>
+        <item name="colorPrimaryVariant">@color/pokeball_black</item>
+        <item name="colorOnPrimary">@color/pokeball_white</item>
+        <item name="colorSecondary">@color/pokeball_black</item>
+        <item name="android:statusBarColor">@color/pokeball_black</item>
+        <item name="android:navigationBarColor">@color/pokeball_black</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/dex_surface</item>
+        <item name="colorOnSurface">@color/dex_on_surface</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorError">@color/dex_accent_variant</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Buscapelea.OutlinedButton</item>
+        <item name="colorDexBg">@color/white</item>
+        <item name="colorDexSurface">@color/dex_surface</item>
+        <item name="colorDexCard">@color/dex_card</item>
+        <item name="colorDexPrimary">@color/pokeball_red</item>
+        <item name="colorDexPrimaryLight">@color/pokeball_red_light</item>
+        <item name="colorDexAccent">@color/dex_yellow</item>
+        <item name="colorDexAccentVariant">@color/dex_accent_variant</item>
+        <item name="colorDexTextPrimary">@color/pokeball_white</item>
+        <item name="colorDexTextSecondary">@color/dex_text_secondary</item>
+        <item name="colorDexDark">@color/pokeball_black</item>
+        <item name="colorDexGreen">@color/dex_green</item>
+        <item name="colorDexRed">@color/dex_red</item>
+        <item name="colorDexBlue">@color/dex_blue</item>
+        <item name="colorDexBackground">@color/pokeball_background</item>
+    </style>
+
+    <!-- ══════════════════════════════════════════════════════════════════
+         TEMA 2 — Zafiro
+         Para añadir TEMA 3: copia este bloque, cambia el nombre a
+         Theme.Buscapelea.NombreTema, define los colores en colors.xml
+         y registra el tema en ThemeManager.kt (un solo sitio).
+         ══════════════════════════════════════════════════════════════════ -->
+    <style name="Theme.Buscapelea.Zafiro" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/zafiro_primary</item>
+        <item name="colorPrimaryVariant">@color/zafiro_card</item>
+        <item name="colorOnPrimary">@color/zafiro_alabaster</item>
+        <item name="colorSecondary">@color/zafiro_card</item>
+        <item name="android:statusBarColor">@color/zafiro_card</item>
+        <item name="android:navigationBarColor">@color/zafiro_card</item>
+        <item name="android:colorBackground">@color/zafiro_bg</item>
+        <item name="colorSurface">@color/zafiro_surface</item>
+        <item name="colorOnSurface">@color/zafiro_alabaster</item>
+        <item name="android:windowBackground">@color/zafiro_bg</item>
+        <item name="colorError">@color/zafiro_ruby</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Buscapelea.OutlinedButton</item>
+        <item name="colorDexBg">@color/zafiro_bg</item>
+        <item name="colorDexSurface">@color/zafiro_surface</item>
+        <item name="colorDexCard">@color/zafiro_card</item>
+        <item name="colorDexPrimary">@color/zafiro_primary</item>
+        <item name="colorDexPrimaryLight">@color/zafiro_primary_light</item>
+        <item name="colorDexAccent">@color/zafiro_glaucous</item>
+        <item name="colorDexAccentVariant">@color/zafiro_ruby</item>
+        <item name="colorDexTextPrimary">@color/zafiro_alabaster</item>
+        <item name="colorDexTextSecondary">@color/zafiro_text_secondary</item>
+        <item name="colorDexDark">@color/black</item>
+        <item name="colorDexGreen">@color/zafiro_glaucous</item>
+        <item name="colorDexRed">@color/zafiro_ruby</item>
+        <item name="colorDexBlue">@color/zafiro_primary</item>
+        <item name="colorDexBackground">@color/zafiro_alabaster</item>
+    </style>
+
+</resources>

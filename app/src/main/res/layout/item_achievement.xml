@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="140dp"
+    android:layout_height="160dp"
+    android:layout_marginEnd="8dp"
+    app:cardBackgroundColor="?attr/colorDexSurface"
+    app:cardCornerRadius="@dimen/card_corner"
+    app:cardElevation="4dp">
+
+    <!-- Contenido del logro -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:gravity="center_horizontal">
+
+        <!-- Icono del logro -->
+        <ImageView
+            android:id="@+id/ivAchievementIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="centerInside"
+            android:src="@android:drawable/star_big_on"
+            android:contentDescription="Logro" />
+
+        <!-- Nombre del logro (PressStart2P) -->
+        <TextView
+            android:id="@+id/tvAchievementName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/pressstart2p_regular"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.2"
+            android:maxLines="2"
+            android:text="Logro"
+            android:textColor="?attr/colorDexAccent"
+            android:textSize="7sp" />
+
+        <!-- Descripción breve (Exo2) -->
+        <TextView
+            android:id="@+id/tvAchievementDescription"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/exo2_variablefont_wght"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="Descripción"
+            android:textColor="?attr/colorDexTextSecondary"
+            android:textSize="9sp" />
+
+        <!-- Fecha de desbloqueo o estado BLOQUEADO (Exo2) -->
+        <TextView
+            android:id="@+id/tvAchievementStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/exo2_variablefont_wght"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="BLOQUEADO"
+            android:textColor="?attr/colorDexTextSecondary"
+            android:textSize="8sp" />
+
+    </LinearLayout>
+
+    <!-- Overlay oscuro para logros bloqueados (encima de todo el contenido) -->
+    <View
+        android:id="@+id/viewLockedOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#99000000"
+        android:visibility="gone" />
+
+</com.google.android.material.card.MaterialCardView>

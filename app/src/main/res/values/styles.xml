@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Usa ?attr/ para que el estilo responda al tema activo automáticamente -->
+    <style name="Widget.Buscapelea.OutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">?attr/colorDexAccent</item>
+        <item name="android:textColor">?attr/colorDexTextPrimary</item>
+    </style>
+
+</resources>

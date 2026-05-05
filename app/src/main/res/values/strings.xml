@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Buscapelea</string>
+    <string name="recordar_nfc">Recordar NFC</string>
+    <string name="victorias_0_ntorneos_participados_0">Victorias: 0\nTorneos Participados: 0</string>
+    <string name="profile_picture">Foto de perfil</string>
+    <!-- Nombres de temas mostrados en ajustes -->
+    <string name="theme_pokedex_rojo">Pokédex Rojo</string>
+    <string name="theme_zafiro">Zafiro</string>
+</resources>

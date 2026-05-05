@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-feature
+        android:name="android.hardware.nfc"
+        android:required="true" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher_custom"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.Buscapelea">
+
+        <activity
+            android:name=".HomeActivity"
+            android:label="Buscapelea"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ProfileActivity"
+            android:label="Perfil"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".SetupActivity"
+            android:label="Configura tu perfil"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".AdminActivity"
+            android:label="Panel de Administrador"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".TrainersActivity"
+            android:label="Entrenadores"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".TournamentsActivity"
+            android:label="Torneos"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".TournamentDetailActivity"
+            android:label="Participantes"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".AchievementsAdminActivity"
+            android:label="Gestión de Logros"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".StatsActivity"
+            android:label="Estadísticas"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".TournamentHistoryDetailActivity"
+            android:label="Detalle de torneo"
+            android:theme="@style/Theme.Buscapelea"
+            android:exported="false"/>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Buscapelea">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Para recibir intents NFC cuando la app está abierta -->
+            <intent-filter>
+                <action android:name="android.nfc.action.TAG_DISCOVERED" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

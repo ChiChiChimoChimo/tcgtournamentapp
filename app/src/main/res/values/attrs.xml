@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Atributos semánticos de color. Añade un nuevo <attr> aquí para extender el sistema. -->
+    <attr name="colorDexBg"            format="color"/>
+    <attr name="colorDexSurface"       format="color"/>
+    <attr name="colorDexCard"          format="color"/>
+    <attr name="colorDexPrimary"       format="color"/>
+    <attr name="colorDexPrimaryLight"  format="color"/>
+    <attr name="colorDexAccent"        format="color"/>
+    <attr name="colorDexAccentVariant" format="color"/>
+    <attr name="colorDexTextPrimary"   format="color"/>
+    <attr name="colorDexTextSecondary" format="color"/>
+    <attr name="colorDexDark"          format="color"/>
+    <attr name="colorDexGreen"         format="color"/>
+    <attr name="colorDexRed"           format="color"/>
+    <attr name="colorDexBlue"          format="color"/>
+    <attr name="colorDexBackground"    format="color"/>
+</resources>

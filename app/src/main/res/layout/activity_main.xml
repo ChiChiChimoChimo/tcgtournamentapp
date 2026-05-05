@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLogin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorDexBackground">
+
+    <!-- Parte superior roja -->
+    <View
+        android:id="@+id/topHalf"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/colorDexPrimary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/middleStripe"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Franja negra central -->
+    <View
+        android:id="@+id/middleStripe"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:background="?attr/colorDexDark"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Segunda franja central -->
+    <View
+        android:id="@+id/middleStripeUpper"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:background="?attr/colorDexDark"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Parte inferior blanca -->
+    <View
+        android:id="@+id/bottomHalf"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/colorDexTextPrimary"
+        app:layout_constraintTop_toBottomOf="@id/middleStripe"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Círculo central externo (negro) -->
+    <View
+        android:id="@+id/centerCircleOuter"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:background="@drawable/circle_black"
+        android:elevation="4dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Círculo central interno (blanco) -->
+    <View
+        android:id="@+id/centerCircleInner"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/circle_white"
+        android:elevation="6dp"
+        app:layout_constraintBottom_toBottomOf="@id/centerCircleOuter"
+        app:layout_constraintEnd_toEndOf="@id/centerCircleOuter"
+        app:layout_constraintStart_toStartOf="@id/centerCircleOuter"
+        app:layout_constraintTop_toTopOf="@id/centerCircleOuter"/>
+
+    <!-- Mensaje de login -->
+    <TextView
+        android:id="@+id/tvLoginMessage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Acerca tu NFC para iniciar sesión"
+        android:textColor="?attr/colorDexDark"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        android:gravity="center"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/centerCircleOuter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Botón invisible para modo "recordar NFC" -->
+    <Button
+        android:id="@+id/button"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="@null"
+        app:layout_constraintTop_toTopOf="@id/centerCircleInner"
+        app:layout_constraintBottom_toBottomOf="@id/centerCircleInner"
+        app:layout_constraintStart_toStartOf="@id/centerCircleInner"
+        app:layout_constraintEnd_toEndOf="@id/centerCircleInner"/>
+
+    <!-- Icono de configuración de servidor (para pruebas) -->
+    <ImageButton
+        android:id="@+id/btnServerConfig"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_settings"
+        android:contentDescription="Configurar servidor"
+        android:elevation="8dp"
+        app:tint="?attr/colorDexDark"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
